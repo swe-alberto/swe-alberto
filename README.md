@@ -1,6 +1,6 @@
-# Hi, I'm Alberto 🇲🇽
+# 🖖 Hi, I'm Alberto 🇲🇽
 
-I'm a university student starting my career in software engineering. I build software with **C++** and **Go**, focusing on **high-performance software** and **full-stack applications**.
+Software Engineer in the early stages of my career, supporting global customers on technical issues and building software with **C++** and **Go**—focused on **high-performance software** and **full-stack applications**.
 
 ### What I do
 - **Build:** High-performance software and mathematical simulations in C++, alongside full-stack applications in Go.

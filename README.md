@@ -6,7 +6,9 @@ Software Engineer in the early stages of my career, supporting global customers 
 - **Build:** High-performance software and mathematical simulations in C++, alongside full-stack applications in Go.
 - **Full-time Work:** Support Agent for a company providing cinema sales software solutions to customers worldwide—troubleshooting live technical issues, reproducing bugs, and supporting global operations.
 - **Volunteer:** Full-Stack Developer and Tech Lead at [Fundación PREVEN](https://prevenac.org/), leading technical direction and building web solutions to support the foundation's mission.
-- **Create:** Content creator sharing technical insights, software engineering lessons, and math concepts across video, blog posts, and social media.
+- **Creator:** Content creator sharing technical insights, software engineering lessons, and math concepts across video, blog posts, and social media.
+- **Student:** Enrolled in Applied Mathematics and Computer Science, diving into the mathematical foundations behind computing to build faster, more performant systems—learning something new every day.
+
 
 ### Tech Stack
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
